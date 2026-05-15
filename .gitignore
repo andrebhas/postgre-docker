@@ -1,0 +1,26 @@
+# Environment Configuration
+# Never commit your environment variables as they contain sensitive credentials
+.env
+.env.*
+!.env.example
+
+# Database Backups
+# Exclude backup files to prevent committing large and sensitive SQL dumps
+backups/
+backup.sql
+*.bak
+*.dump
+*.sql.gz
+
+# Local PostgreSQL Data
+# If PGDATA is ever mapped to a local directory instead of a named volume
+pgdata/
+data/
+
+# OS and Editor Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
